@@ -54,7 +54,3 @@ Drivers/        CMSIS + STM32F4xx HAL driver
 STM32CubeIDE/   IDE project, linker scripts, build output (git-ignored)
 SWD_STM32.ioc   STM32CubeMX configuration
 ```
-
-> Note: the CubeMX/IDE project is still named `SWD_STM32`. Renaming it to
-> `STM32F411_RegLevel_Blink` is a separate step inside STM32CubeIDE
-> (touches `.project`, `.cproject`, and `.ioc`).
