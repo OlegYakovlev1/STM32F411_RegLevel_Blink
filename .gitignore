@@ -1,0 +1,32 @@
+# ---- STM32CubeIDE build output ----
+# Generated on every build — never commit.
+Debug/
+Release/
+*/Debug/
+*/Release/
+
+# ---- Compiler / linker artifacts ----
+*.o
+*.d
+*.su
+*.elf
+*.bin
+*.hex
+*.list
+*.map
+*.a
+
+# ---- STM32CubeIDE / Eclipse local metadata ----
+# Keep .project, .cproject and .ioc (they define the project).
+# Ignore per-user workspace state.
+.metadata/
+RemoteSystemsTempFiles/
+*.launch
+
+# ---- OS / editor junk ----
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*~
+.vscode/
